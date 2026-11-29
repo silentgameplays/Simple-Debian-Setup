@@ -246,6 +246,8 @@
 **Hold certain packages from updating on Testing/Sid when issues occur, for example Linux kernel**
 
 * ``sudo apt-mark hold linux-base-amd64 linux-image-amd64 linux-libc-dev``
+**Unhold** 
+* ``sudo apt-mark unhold linux-base-amd64 linux-image-amd64 linux-libc-dev``
 
 # 7. Adding Multiarch is very important! 
 **(You will need it for AMD and NVIDIA drivers,Vulkan,Steam,Lutris,Heroic and other gaming related things)**
