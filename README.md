@@ -1027,6 +1027,13 @@
 * ``ss -uln``
 * ``ss -ap``
 * ``ss -x``
+* ``ss -pt``
+* ``ss -p -tn state connected``
+* ``ss -tn dst 127.0.0.1``
+* ``ss -tn src 127.0.0.1``
+* ``ss -tnp dst 127.0.0.1 dport = :22``
+* ``ss -tuln``
+* ``ss -tulnp``
 * ``nslookup debian.org``
 * ``whois 127.0.0.1``
 * ``ping 127.0.0.1``
